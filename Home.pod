@@ -1,1 +1,0 @@
-L<"onmouseover="alert(1)|javascript:alert%28location%29>
